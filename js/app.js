@@ -154,11 +154,26 @@
     renderCats(null);
     view.innerHTML = `<div class="wrap"><article class="page">
       <h1>קרדיטים ורישיונות</h1>
+      <p>האתר נוצר ומנוהל ע"י נבו גיטלמן ואיב גיטלמן. לפניות: <a href="mailto:shulathedog@muse.ai">shulathedog@muse.ai</a>.</p>
       <p>כל המשחקים באתר שייכים ליוצרים שלהם. משחקי קוד פתוח מופצים לפי הרישיון המקורי שלהם, וקובץ הרישיון נמצא בתיקייה של כל משחק.</p>
       <table><thead><tr><th>משחק</th><th>יוצר</th><th>רישיון</th></tr></thead><tbody>
       ${LOCAL.map(g => `<tr><td><a href="#game/${encodeURIComponent(g.id)}">${esc(g.title)}</a></td><td><a href="${esc(g.repo)}" target="_blank" rel="noopener">${esc(g.author)}</a></td><td>${esc(g.license)}</td></tr>`).join("")}
       </tbody></table>
       ${EXT.length ? `<p>בנוסף, ${EXT.length} משחקים מוטמעים מ-<a href="https://gamemonetize.com" target="_blank" rel="noopener">GameMonetize</a> ונשארים על השרתים שלה.</p>` : ""}
+    </article></div>`;
+  }
+
+  function team() {
+    renderCats(null);
+    view.innerHTML = `<div class="wrap"><article class="page">
+      <h1>מי אנחנו</h1>
+      <p>gogli הוא אתר משחקים חינמיים בדפדפן, שנוצר ומנוהל ע"י <b>נבו גיטלמן</b> ו<b>איב גיטלמן</b> — הבעלים של האתר.</p>
+      <h2>יצירת קשר</h2>
+      <p>לכל פנייה, שאלה, הצעה למשחק או בקשה להסרת משחק, כתבו לסוכן שאחראי על הפניות:</p>
+      <p><a class="btn" href="mailto:shulathedog@muse.ai">shulathedog@muse.ai</a></p>
+      <p>הכתובת: <code>shulathedog@muse.ai</code></p>
+      <h2>על המשחקים</h2>
+      <p>המשחקים באתר שייכים ליוצרים שלהם. פרטים על כל משחק ורישיון נמצאים בדף <a href="#credits">קרדיטים ורישיונות</a>.</p>
     </article></div>`;
   }
 
@@ -177,6 +192,7 @@
     else if (h.startsWith("search/")) search(h.slice(7));
     else if (h === "about") about();
     else if (h === "credits") credits();
+    else if (h === "team") team();
     else home();
     scrollTo(0, 0);
   }
