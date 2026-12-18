@@ -1,0 +1,108 @@
+// משחקים שמאוחסנים אצלנו באתר (קוד פתוח, עם רישיון שמתיר הפצה).
+// כל משחק יושב בתיקייה games/<id>/ ונפתח בתוך iframe.
+// כדי להוסיף משחק: מעתיקים את התיקייה שלו ל-games/ ומוסיפים כאן שורה.
+window.GOGLI_GAMES = [
+  {
+    id: "2048",
+    title: "2048",
+    cat: "חשיבה",
+    src: "games/2048/index.html",
+    thumb: "thumbs/2048.jpg",
+    desc: "מחליקים אריחים עם החיצים. שני אריחים עם אותו מספר מתאחדים. מגיעים ל-2048?",
+    keys: "חיצים במקלדת או החלקה באצבע",
+    author: "Gabriele Cirulli",
+    license: "MIT",
+    repo: "https://github.com/gabrielecirulli/2048",
+    hot: true
+  },
+  {
+    id: "hextris",
+    title: "Hextris",
+    cat: "חשיבה",
+    src: "games/hextris/index.html",
+    thumb: "thumbs/hextris.jpg",
+    desc: "מסובבים משושה ותופסים בלוקים צבעוניים. שלושה באותו צבע נעלמים.",
+    keys: "חץ ימינה ושמאלה, או לחיצה על צידי המסך",
+    author: "Hextris team",
+    license: "GPL-3.0",
+    repo: "https://github.com/Hextris/hextris",
+    hot: true
+  },
+  {
+    id: "clumsy-bird",
+    title: "Clumsy Bird",
+    cat: "אקשן",
+    src: "games/clumsy-bird/index.html",
+    thumb: "thumbs/clumsy-bird.jpg",
+    desc: "ציפור מגושמת מנסה לעבור בין צינורות. כל לחיצה מעיפה אותה למעלה.",
+    keys: "רווח, קליק או נגיעה",
+    author: "Ellison Leão",
+    license: "GPL-3.0",
+    repo: "https://github.com/ellisonleao/clumsy-bird"
+  },
+  {
+    id: "breakout",
+    title: "Breakout",
+    cat: "קלאסי",
+    src: "games/breakout/index.html",
+    thumb: "thumbs/breakout.jpg",
+    desc: "שוברים קירות של לבנים עם כדור ומחבט. עשרות שלבים.",
+    keys: "חיצים או עכבר, רווח לשחרור הכדור",
+    author: "Jake Gordon",
+    license: "MIT",
+    repo: "https://github.com/jakesgordon/javascript-breakout"
+  },
+  {
+    id: "racer",
+    title: "Racer",
+    cat: "מרוצים",
+    src: "games/racer/v4.final.html",
+    thumb: "thumbs/racer.jpg",
+    desc: "מרוץ פסאודו-תלת-ממדי בכביש מתפתל עם גבעות ומכוניות.",
+    keys: "חיצים לנהיגה",
+    author: "Jake Gordon",
+    license: "MIT",
+    repo: "https://github.com/jakesgordon/javascript-racer",
+    hot: true
+  },
+  {
+    id: "onslaught",
+    title: "Onslaught! Arena",
+    cat: "אקשן",
+    src: "games/onslaught/index.html",
+    thumb: "thumbs/onslaught.jpg",
+    desc: "זירה מימי הביניים: גלים של מפלצות, נשקים חדשים ושורדים כמה שיותר.",
+    keys: "WASD לתנועה, חיצים לירי",
+    author: "Lost Decade Games",
+    license: "GPL",
+    repo: "https://github.com/lostdecade/onslaught_arena"
+  },
+  {
+    id: "avabranch",
+    title: "Avabranch",
+    cat: "אקשן",
+    src: "games/avabranch/index.html",
+    thumb: "thumbs/avabranch.jpg",
+    desc: "קו שמתפצל לעוד ועוד ענפים. מתחמקים מהבלוקים הנופלים.",
+    keys: "חיצים ימינה ושמאלה, רווח לפיצול",
+    author: "Zolmeister",
+    license: "MIT",
+    repo: "https://github.com/Zolmeister/avabranch"
+  },
+  {
+    id: "adarkroom",
+    title: "A Dark Room",
+    cat: "הרפתקאות",
+    src: "games/adarkroom/index.html",
+    thumb: "thumbs/adarkroom.jpg",
+    desc: "חדר חשוך ומדורה. משחק טקסט מינימליסטי שהופך להרפתקה שלמה.",
+    keys: "עכבר",
+    author: "Doublespeak Games",
+    license: "MPL-2.0",
+    repo: "https://github.com/doublespeakgames/adarkroom"
+  }
+];
+
+// משחקים מרשת הפצה (GameMonetize). הקובץ data/external-games.js
+// נוצר ע"י הסקריפט scripts/update-games.mjs. אם הוא לא קיים, הרשימה ריקה.
+window.GOGLI_EXTERNAL = window.GOGLI_EXTERNAL || [];
